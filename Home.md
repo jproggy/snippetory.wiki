@@ -5,7 +5,7 @@ While template engines are based on scipting languages, overwhelming templates w
 * [Encodings](http://www.jproggy.org/snippetory/Encodings.html) make sure the output is sane.
 * [Formats](http://www.jproggy.org/snippetory/Formats.html) ease the binding of different datatypes and formatting acording to the locale.
 * The [sql](http://www.jproggy.org/snippetory/snippetorySql.html) module provides named parameters to [JDBC](https://www.oracle.com/database/technologies/appdev/jdbc.html) no matter it's for
-** [Mysql](https://www.mysql.com)
-** [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-2019)
-** [Oracle](https://www.oracle.com/database/)
-** or any other JDBC database
+  * [Mysql](https://www.mysql.com)
+  * [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-2019)
+  * [Oracle](https://www.oracle.com/database/)
+  * or any other JDBC database
