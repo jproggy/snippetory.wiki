@@ -1,7 +1,7 @@
 ![Logo](http://www.jproggy.org/img/snippetorytx60.png)
 # A templating platform for java
 
-While template engines are based on scripting languages, overwhelming templates with all types of logic Snippetory rather acts as a next generation token replacer. 
+While template engines, that are based on scripting languages, often lead to templates, overwhelmingly filled with all types of logic, Snippetory rather acts as a next generation token replacer. 
 * By [regions](http://www.jproggy.org/snippetory/Syntax.html#Region) it supports loops and conditional inclusion
 * metadata describes how data is bound to the template. 
 * Using the right [Syntax](http://www.jproggy.org/snippetory/Syntax.html) it's possible to create [intact templates](http://www.jproggy.org/snippetory/IntactTemplates.html).
@@ -14,5 +14,5 @@ While template engines are based on scripting languages, overwhelming templates 
   * [Oracle](https://www.oracle.com/database/)
   * or any other JDBC database
 * The Groovy module provides 
-  * a [TemplateBuilder](https://github.com/jproggy/snippetory/blob/master/snippetory-core/src/main/java/org/jproggy/snippetory/spi/TemplateWrapper.java)
-  * and a [TemplateDynamizer](https://github.com/jproggy/snippetory/blob/master/snippetory-core/src/main/java/org/jproggy/snippetory/spi/TemplateWrapper.java) to make the usage of Snippetory in pretty transparent
+  * a [TemplateBuilder](https://github.com/jproggy/snippetory/blob/master/snippetory-groovy/src/main/groovy/org/jproggy/snippetory/groovy/TemplateBuilder.groovy)
+  * and a [TemplateDynamizer](https://github.com/jproggy/snippetory/blob/master/snippetory-groovy/src/main/groovy/org/jproggy/snippetory/groovy/TemplateDynamizer.groovy) to make the usage of Snippetory in pretty transparent
