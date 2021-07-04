@@ -2,7 +2,7 @@
 # A code generation platform for java
 
 While template engines, that are based on scripting languages, often lead to templates, overwhelmingly filled with all types of logic, Snippetory rather acts as a next generation token replacer. 
-* By [regions](https://www.jproggy.org/snippetory/Syntax.html#Region) it supports loops and conditional inclusion
+* By [regions](https://www.jproggy.org/snippetory/syntax/#Region) it supports loops and conditional inclusion
 * metadata describes how data is bound to the template. 
 * [intact templates](https://www.jproggy.org/snippetory/intact-templates/) makes code generation more efficient. By using the right [Syntax](https://www.jproggy.org/snippetory/syntax/) it's possible to create have re-factoring support and other goodies on your templates.
 * [Encodings](https://www.jproggy.org/snippetory/encodings/) make sure the output is sane.
