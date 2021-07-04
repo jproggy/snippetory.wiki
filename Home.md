@@ -1,10 +1,10 @@
 ![Logo](http://www.jproggy.org/img/snippetorytx60.png)
-# A templating platform for java
+# A code generation platform for java
 
 While template engines, that are based on scripting languages, often lead to templates, overwhelmingly filled with all types of logic, Snippetory rather acts as a next generation token replacer. 
 * By [regions](http://www.jproggy.org/snippetory/Syntax.html#Region) it supports loops and conditional inclusion
 * metadata describes how data is bound to the template. 
-* Using the right [Syntax](http://www.jproggy.org/snippetory/Syntax.html) it's possible to create [intact templates](http://www.jproggy.org/snippetory/IntactTemplates.html).
+* [intact templates](http://www.jproggy.org/snippetory/IntactTemplates.html) makes code generation more efficent. By using the right [Syntax](http://www.jproggy.org/snippetory/Syntax.html) it's possible to create have re-factoring support and other goodies on your templates.
 * [Encodings](http://www.jproggy.org/snippetory/Encodings.html) make sure the output is sane.
 * [Formats](http://www.jproggy.org/snippetory/Formats.html) ease the binding of different datatypes and formatting according to the locale.
 * [TemplateWrapper](https://github.com/jproggy/snippetory/blob/master/snippetory-core/src/main/java/org/jproggy/snippetory/spi/TemplateWrapper.java) allow implementation of [crosscutting concerns](https://oncodedesign.com/crosscutting-concerns/)
